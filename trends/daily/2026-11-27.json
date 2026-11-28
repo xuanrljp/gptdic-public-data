@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T22:01:06.288Z",
+  "date": "2026-11-27",
+  "expires_at": "2026-11-29T22:01:06.288Z",
+  "source": {
+    "provider": "google_trends",
+    "dataset": "bigquery-public-data.google_trends",
+    "region": "US",
+    "tables": [
+      "top_terms",
+      "top_rising_terms"
+    ],
+    "attribution": "Data source: Google Trends"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "slug": "bear",
+      "word": "bear",
+      "score": 93,
+      "reason": "rising_search",
+      "matched_terms": [
+        "bears vs lions"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "cowboy",
+      "word": "cowboy",
+      "score": 92,
+      "reason": "rising_search",
+      "matched_terms": [
+        "eagles vs cowboys",
+        "cowboys vs eagles",
+        "cowboys",
+        "cowboys game"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "eagle",
+      "word": "eagle",
+      "score": 92,
+      "reason": "rising_search",
+      "matched_terms": [
+        "eagles vs cowboys",
+        "eagles game",
+        "cowboys vs eagles",
+        "eagles"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "bill",
+      "word": "bill",
+      "score": 89,
+      "reason": "rising_search",
+      "matched_terms": [
+        "chiefs vs bills",
+        "bills vs chiefs"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "lion",
+      "word": "lion",
+      "score": 87,
+      "reason": "rising_search",
+      "matched_terms": [
+        "bears vs lions"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "cousin",
+      "word": "cousin",
+      "score": 87,
+      "reason": "top_search",
+      "matched_terms": [
+        "andrea stewart cousins"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "peacock",
+      "word": "peacock",
+      "score": 86,
+      "reason": "rising_search",
+      "matched_terms": [
+        "peahen"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "walk",
+      "word": "walk",
+      "score": 85,
+      "reason": "rising_search",
+      "matched_terms": [
+        "alice walker"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "game",
+      "word": "game",
+      "score": 83,
+      "reason": "rising_search",
+      "matched_terms": [
+        "eagles game",
+        "cowboys game"
+      ]
+    }
+  ],
+  "fallback_used": false
+}
