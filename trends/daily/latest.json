@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T22:00:50.679Z",
-  "date": "2026-11-28",
-  "expires_at": "2026-11-30T22:00:50.679Z",
+  "generated_at": "2026-12-01T05:30:51.089Z",
+  "date": "2026-11-30",
+  "expires_at": "2026-12-02T05:30:51.089Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,93 +16,94 @@
   "items": [
     {
       "rank": 1,
-      "slug": "reed",
-      "word": "reed",
+      "slug": "brown",
+      "word": "brown",
       "score": 92,
       "reason": "rising_search",
       "matched_terms": [
-        "bronson reed"
+        "browns",
+        "raiders vs browns"
       ]
     },
     {
       "rank": 2,
-      "slug": "state",
-      "word": "state",
-      "score": 92,
-      "reason": "top_search",
+      "slug": "giant",
+      "word": "giant",
+      "score": 91,
+      "reason": "rising_search",
       "matched_terms": [
-        "canada–united states border"
+        "giants vs colts"
       ]
     },
     {
       "rank": 3,
-      "slug": "peacock",
-      "word": "peacock",
-      "score": 89,
-      "reason": "rising_search",
+      "slug": "microphone",
+      "word": "microphone",
+      "score": 88,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "peahen"
+        "mike norvell",
+        "mike love"
       ]
     },
     {
       "rank": 4,
-      "slug": "oklahoma",
-      "word": "Oklahoma",
-      "score": 89,
+      "slug": "star",
+      "word": "star",
+      "score": 88,
       "reason": "top_search",
       "matched_terms": [
-        "oklahoma vs missouri"
+        "star wars starfighter"
       ]
     },
     {
       "rank": 5,
-      "slug": "walk",
-      "word": "walk",
-      "score": 87,
-      "reason": "rising_search",
+      "slug": "war",
+      "word": "war",
+      "score": 88,
+      "reason": "top_search",
       "matched_terms": [
-        "alice walker"
+        "star wars starfighter"
       ]
     },
     {
       "rank": 6,
-      "slug": "border",
-      "word": "border",
-      "score": 84,
+      "slug": "ban",
+      "word": "ban",
+      "score": 86,
       "reason": "top_search",
       "matched_terms": [
-        "canada–united states border"
+        "mtg banned and restricted announcement"
       ]
     },
     {
       "rank": 7,
-      "slug": "spur",
-      "word": "spur",
-      "score": 80,
+      "slug": "viking",
+      "word": "Viking",
+      "score": 86,
       "reason": "rising_search",
       "matched_terms": [
-        "lakers vs spurs"
+        "falcons vs vikings"
       ]
     },
     {
       "rank": 8,
-      "slug": "bill",
-      "word": "bill",
-      "score": 72,
-      "reason": "rising_search",
+      "slug": "cancer",
+      "word": "cancer",
+      "score": 84,
+      "reason": "top_search",
       "matched_terms": [
-        "bills vs chiefs",
-        "chiefs vs bills"
+        "cancer"
       ]
     },
     {
       "rank": 9,
-      "slug": "blacksmith",
-      "word": "blacksmith",
-      "score": 64,
+      "slug": "benefit",
+      "word": "benefit",
+      "score": 83,
       "reason": "top_search",
       "matched_terms": [
-        "jeremiah smith"
+        "social security benefits"
       ]
     }
   ],

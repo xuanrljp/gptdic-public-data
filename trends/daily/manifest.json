@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "latest": "latest.json",
-  "generated_at": "2026-11-29T22:00:50.679Z",
+  "generated_at": "2026-12-01T05:30:51.089Z",
   "items_count": 9,
   "history": [
     {
-      "date": "2026-11-28",
-      "file": "2026-11-28.json",
-      "generated_at": "2026-11-29T22:00:50.679Z"
+      "date": "2026-11-30",
+      "file": "2026-11-30.json",
+      "generated_at": "2026-12-01T05:30:51.089Z"
     },
     {
       "date": "2026-05-03",
