@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-03T17:00:44.995Z",
+  "date": "2026-12-02",
+  "expires_at": "2026-12-04T17:00:44.995Z",
+  "source": {
+    "provider": "google_trends",
+    "dataset": "bigquery-public-data.google_trends",
+    "region": "US",
+    "tables": [
+      "top_terms",
+      "top_rising_terms"
+    ],
+    "attribution": "Data source: Google Trends"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "slug": "audio",
+      "word": "audio",
+      "score": 91,
+      "reason": "top_search",
+      "matched_terms": [
+        "find my audio twin"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "word",
+      "word": "word",
+      "score": 90,
+      "reason": "top_search",
+      "matched_terms": [
+        "parcells word"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "buffet",
+      "word": "buffet",
+      "score": 89,
+      "reason": "rising_search",
+      "matched_terms": [
+        "warren buffet"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "palace",
+      "word": "palace",
+      "score": 86,
+      "reason": "top_search",
+      "matched_terms": [
+        "chelsea vs palace"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "recall",
+      "word": "recall",
+      "score": 86,
+      "reason": "top_search",
+      "matched_terms": [
+        "ford recalls carbon monoxide"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "movie",
+      "word": "movie",
+      "score": 83,
+      "reason": "rising_search",
+      "matched_terms": [
+        "michael caine movies"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "spine",
+      "word": "spine",
+      "score": 81,
+      "reason": "rising_search",
+      "matched_terms": [
+        "kyle kennedy spinal cord injury"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "flood",
+      "word": "flood",
+      "score": 80,
+      "reason": "rising_search",
+      "matched_terms": [
+        "southern california floods"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "carbon",
+      "word": "carbon",
+      "score": 80,
+      "reason": "top_search",
+      "matched_terms": [
+        "ford recalls carbon monoxide"
+      ]
+    }
+  ],
+  "fallback_used": false
+}

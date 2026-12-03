@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T12:51:25.974Z",
-  "date": "2026-11-30",
-  "expires_at": "2026-12-03T12:51:25.974Z",
+  "generated_at": "2026-12-03T17:00:44.995Z",
+  "date": "2026-12-02",
+  "expires_at": "2026-12-04T17:00:44.995Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,94 +16,92 @@
   "items": [
     {
       "rank": 1,
-      "slug": "brown",
-      "word": "brown",
-      "score": 92,
-      "reason": "rising_search",
+      "slug": "audio",
+      "word": "audio",
+      "score": 91,
+      "reason": "top_search",
       "matched_terms": [
-        "browns",
-        "raiders vs browns"
+        "find my audio twin"
       ]
     },
     {
       "rank": 2,
-      "slug": "giant",
-      "word": "giant",
-      "score": 91,
-      "reason": "rising_search",
+      "slug": "word",
+      "word": "word",
+      "score": 90,
+      "reason": "top_search",
       "matched_terms": [
-        "giants vs colts"
+        "parcells word"
       ]
     },
     {
       "rank": 3,
-      "slug": "microphone",
-      "word": "microphone",
-      "score": 88,
-      "reason": "mixed_signal",
+      "slug": "buffet",
+      "word": "buffet",
+      "score": 89,
+      "reason": "rising_search",
       "matched_terms": [
-        "mike love",
-        "mike norvell"
+        "warren buffet"
       ]
     },
     {
       "rank": 4,
-      "slug": "star",
-      "word": "star",
-      "score": 88,
+      "slug": "palace",
+      "word": "palace",
+      "score": 86,
       "reason": "top_search",
       "matched_terms": [
-        "star wars starfighter"
+        "chelsea vs palace"
       ]
     },
     {
       "rank": 5,
-      "slug": "war",
-      "word": "war",
-      "score": 88,
+      "slug": "recall",
+      "word": "recall",
+      "score": 86,
       "reason": "top_search",
       "matched_terms": [
-        "star wars starfighter"
+        "ford recalls carbon monoxide"
       ]
     },
     {
       "rank": 6,
-      "slug": "ban",
-      "word": "ban",
-      "score": 86,
-      "reason": "top_search",
+      "slug": "movie",
+      "word": "movie",
+      "score": 83,
+      "reason": "rising_search",
       "matched_terms": [
-        "mtg banned and restricted announcement"
+        "michael caine movies"
       ]
     },
     {
       "rank": 7,
-      "slug": "viking",
-      "word": "Viking",
-      "score": 86,
+      "slug": "spine",
+      "word": "spine",
+      "score": 81,
       "reason": "rising_search",
       "matched_terms": [
-        "falcons vs vikings"
+        "kyle kennedy spinal cord injury"
       ]
     },
     {
       "rank": 8,
-      "slug": "cancer",
-      "word": "cancer",
-      "score": 84,
-      "reason": "top_search",
+      "slug": "flood",
+      "word": "flood",
+      "score": 80,
+      "reason": "rising_search",
       "matched_terms": [
-        "cancer"
+        "southern california floods"
       ]
     },
     {
       "rank": 9,
-      "slug": "benefit",
-      "word": "benefit",
-      "score": 83,
+      "slug": "carbon",
+      "word": "carbon",
+      "score": 80,
       "reason": "top_search",
       "matched_terms": [
-        "social security benefits"
+        "ford recalls carbon monoxide"
       ]
     }
   ],
