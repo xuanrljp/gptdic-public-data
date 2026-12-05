@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T22:18:56.318Z",
-  "date": "2026-12-02",
-  "expires_at": "2026-12-05T22:18:56.318Z",
+  "generated_at": "2026-12-05T22:08:40.848Z",
+  "date": "2026-12-04",
+  "expires_at": "2026-12-06T22:08:40.848Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,92 +16,94 @@
   "items": [
     {
       "rank": 1,
-      "slug": "audio",
-      "word": "audio",
-      "score": 91,
+      "slug": "cruise",
+      "word": "cruise",
+      "score": 92,
       "reason": "top_search",
       "matched_terms": [
-        "find my audio twin"
+        "leo conlon cruise ship"
       ]
     },
     {
       "rank": 2,
-      "slug": "word",
-      "word": "word",
-      "score": 90,
+      "slug": "exit",
+      "word": "exit",
+      "score": 89,
       "reason": "top_search",
       "matched_terms": [
-        "parcells word"
+        "llbean exiting japanese retail market"
       ]
     },
     {
       "rank": 3,
-      "slug": "buffet",
-      "word": "buffet",
+      "slug": "market",
+      "word": "market",
       "score": 89,
-      "reason": "rising_search",
+      "reason": "top_search",
       "matched_terms": [
-        "warren buffet"
+        "elko new market",
+        "llbean exiting japanese retail market"
       ]
     },
     {
       "rank": 4,
-      "slug": "palace",
-      "word": "palace",
-      "score": 86,
+      "slug": "panic",
+      "word": "panic",
+      "score": 85,
       "reason": "top_search",
       "matched_terms": [
-        "chelsea vs palace"
+        "panic carefully"
       ]
     },
     {
       "rank": 5,
-      "slug": "recall",
-      "word": "recall",
-      "score": 86,
-      "reason": "top_search",
+      "slug": "game",
+      "word": "game",
+      "score": 84,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "ford recalls carbon monoxide"
+        "ohio state bowl game",
+        "chiefs game"
       ]
     },
     {
       "rank": 6,
-      "slug": "movie",
-      "word": "movie",
-      "score": 83,
+      "slug": "buck",
+      "word": "buck",
+      "score": 81,
       "reason": "rising_search",
       "matched_terms": [
-        "michael caine movies"
+        "knicks vs bucks"
       ]
     },
     {
       "rank": 7,
-      "slug": "spine",
-      "word": "spine",
+      "slug": "football",
+      "word": "football",
       "score": 81,
       "reason": "rising_search",
       "matched_terms": [
-        "kyle kennedy spinal cord injury"
+        "thursday night football"
       ]
     },
     {
       "rank": 8,
-      "slug": "flood",
-      "word": "flood",
+      "slug": "bull",
+      "word": "bull",
       "score": 80,
       "reason": "rising_search",
       "matched_terms": [
-        "southern california floods"
+        "cavaliers vs bulls"
       ]
     },
     {
       "rank": 9,
-      "slug": "carbon",
-      "word": "carbon",
-      "score": 80,
-      "reason": "top_search",
+      "slug": "spur",
+      "word": "spur",
+      "score": 79,
+      "reason": "rising_search",
       "matched_terms": [
-        "ford recalls carbon monoxide"
+        "raptors vs spurs"
       ]
     }
   ],
