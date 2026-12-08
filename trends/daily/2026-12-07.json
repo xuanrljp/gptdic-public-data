@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-08T03:59:00.326Z",
+  "date": "2026-12-07",
+  "expires_at": "2026-12-09T03:59:00.326Z",
+  "source": {
+    "provider": "google_trends",
+    "dataset": "bigquery-public-data.google_trends",
+    "region": "US",
+    "tables": [
+      "top_terms",
+      "top_rising_terms"
+    ],
+    "attribution": "Data source: Google Trends"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "slug": "pass",
+      "word": "pass",
+      "score": 98,
+      "reason": "top_search",
+      "matched_terms": [
+        "country singer jeanne pruett passes"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "giant",
+      "word": "giant",
+      "score": 96,
+      "reason": "rising_search",
+      "matched_terms": [
+        "49ers vs giants"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "bill",
+      "word": "bill",
+      "score": 91,
+      "reason": "rising_search",
+      "matched_terms": [
+        "bills vs patriots"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "eagle",
+      "word": "eagle",
+      "score": 89,
+      "reason": "rising_search",
+      "matched_terms": [
+        "eagles vs cardinals"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "bear",
+      "word": "bear",
+      "score": 88,
+      "reason": "rising_search",
+      "matched_terms": [
+        "jaguars vs bears"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "saint",
+      "word": "saint",
+      "score": 87,
+      "reason": "rising_search",
+      "matched_terms": [
+        "packers vs saints"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "rock",
+      "word": "rock",
+      "score": 87,
+      "reason": "top_search",
+      "matched_terms": [
+        "rock musician"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "panther",
+      "word": "panther",
+      "score": 86,
+      "reason": "rising_search",
+      "matched_terms": [
+        "panthers vs vikings"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "viking",
+      "word": "Viking",
+      "score": 86,
+      "reason": "rising_search",
+      "matched_terms": [
+        "panthers vs vikings"
+      ]
+    }
+  ],
+  "fallback_used": false
+}

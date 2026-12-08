@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T22:14:24.177Z",
-  "date": "2026-12-05",
-  "expires_at": "2026-12-07T22:14:24.177Z",
+  "generated_at": "2026-12-08T03:59:00.326Z",
+  "date": "2026-12-07",
+  "expires_at": "2026-12-09T03:59:00.326Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,95 +16,92 @@
   "items": [
     {
       "rank": 1,
-      "slug": "fire",
-      "word": "fire",
-      "score": 93,
+      "slug": "pass",
+      "word": "pass",
+      "score": 98,
       "reason": "top_search",
       "matched_terms": [
-        "execution by firing squad"
+        "country singer jeanne pruett passes"
       ]
     },
     {
       "rank": 2,
-      "slug": "wake",
-      "word": "wake",
-      "score": 91,
+      "slug": "giant",
+      "word": "giant",
+      "score": 96,
       "reason": "rising_search",
       "matched_terms": [
-        "wake forest vs miami",
-        "wake forest",
-        "wake forest vs miami fl",
-        "wake forest football"
+        "49ers vs giants"
       ]
     },
     {
       "rank": 3,
-      "slug": "sculpture",
-      "word": "sculpture",
-      "score": 90,
+      "slug": "bill",
+      "word": "bill",
+      "score": 91,
       "reason": "rising_search",
       "matched_terms": [
-        "calder sculpture"
+        "bills vs patriots"
       ]
     },
     {
       "rank": 4,
-      "slug": "family",
-      "word": "family",
-      "score": 88,
-      "reason": "top_search",
+      "slug": "eagle",
+      "word": "eagle",
+      "score": 89,
+      "reason": "rising_search",
       "matched_terms": [
-        "warren buffett family holiday gifts"
+        "eagles vs cardinals"
       ]
     },
     {
       "rank": 5,
-      "slug": "game",
-      "word": "game",
-      "score": 87,
-      "reason": "top_search",
+      "slug": "bear",
+      "word": "bear",
+      "score": 88,
+      "reason": "rising_search",
       "matched_terms": [
-        "texas georgia game"
+        "jaguars vs bears"
       ]
     },
     {
       "rank": 6,
-      "slug": "squad",
-      "word": "squad",
+      "slug": "saint",
+      "word": "saint",
       "score": 87,
-      "reason": "top_search",
+      "reason": "rising_search",
       "matched_terms": [
-        "execution by firing squad"
+        "packers vs saints"
       ]
     },
     {
       "rank": 7,
-      "slug": "spur",
-      "word": "spur",
-      "score": 86,
-      "reason": "rising_search",
+      "slug": "rock",
+      "word": "rock",
+      "score": 87,
+      "reason": "top_search",
       "matched_terms": [
-        "spurs vs mavericks"
+        "rock musician"
       ]
     },
     {
       "rank": 8,
-      "slug": "champion",
-      "word": "champion",
-      "score": 83,
-      "reason": "top_search",
+      "slug": "panther",
+      "word": "panther",
+      "score": 86,
+      "reason": "rising_search",
       "matched_terms": [
-        "sec championship"
+        "panthers vs vikings"
       ]
     },
     {
       "rank": 9,
-      "slug": "holiday",
-      "word": "holiday",
-      "score": 82,
-      "reason": "top_search",
+      "slug": "viking",
+      "word": "Viking",
+      "score": 86,
+      "reason": "rising_search",
       "matched_terms": [
-        "warren buffett family holiday gifts"
+        "panthers vs vikings"
       ]
     }
   ],
