@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T01:09:34.267Z",
-  "date": "2026-12-07",
-  "expires_at": "2026-12-10T01:09:34.267Z",
+  "generated_at": "2026-12-10T05:28:23.691Z",
+  "date": "2026-12-09",
+  "expires_at": "2026-12-11T05:28:23.691Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,92 +16,98 @@
   "items": [
     {
       "rank": 1,
-      "slug": "pass",
-      "word": "pass",
-      "score": 98,
+      "slug": "forecast",
+      "word": "forecast",
+      "score": 96,
       "reason": "top_search",
       "matched_terms": [
-        "country singer jeanne pruett passes"
+        "noaa heavy snow forecast"
       ]
     },
     {
       "rank": 2,
-      "slug": "giant",
-      "word": "giant",
-      "score": 96,
+      "slug": "spur",
+      "word": "spur",
+      "score": 88,
       "reason": "rising_search",
       "matched_terms": [
-        "49ers vs giants"
+        "spurs",
+        "spurs vs grizzlies"
       ]
     },
     {
       "rank": 3,
-      "slug": "bill",
-      "word": "bill",
-      "score": 91,
+      "slug": "mill",
+      "word": "mill",
+      "score": 87,
       "reason": "rising_search",
       "matched_terms": [
-        "bills vs patriots"
+        "frank miller"
       ]
     },
     {
       "rank": 4,
-      "slug": "eagle",
-      "word": "eagle",
-      "score": 89,
+      "slug": "state",
+      "word": "state",
+      "score": 87,
       "reason": "rising_search",
       "matched_terms": [
-        "eagles vs cardinals"
+        "social security card replacement all states"
       ]
     },
     {
       "rank": 5,
-      "slug": "bear",
-      "word": "bear",
-      "score": 88,
+      "slug": "card",
+      "word": "card",
+      "score": 85,
       "reason": "rising_search",
       "matched_terms": [
-        "jaguars vs bears"
+        "social security card replacement all states"
       ]
     },
     {
       "rank": 6,
-      "slug": "saint",
-      "word": "saint",
-      "score": 87,
+      "slug": "hawk",
+      "word": "hawk",
+      "score": 83,
       "reason": "rising_search",
       "matched_terms": [
-        "packers vs saints"
+        "celtics vs hawks"
       ]
     },
     {
       "rank": 7,
-      "slug": "rock",
-      "word": "rock",
-      "score": 87,
-      "reason": "top_search",
+      "slug": "cowboy",
+      "word": "cowboy",
+      "score": 82,
+      "reason": "rising_search",
       "matched_terms": [
-        "rock musician"
+        "cowboys",
+        "cowboys vs seahawks"
       ]
     },
     {
       "rank": 8,
-      "slug": "panther",
-      "word": "panther",
-      "score": 86,
-      "reason": "rising_search",
+      "slug": "champion",
+      "word": "champion",
+      "score": 79,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "panthers vs vikings"
+        "uefa champions league",
+        "champions league",
+        "champions league schedule"
       ]
     },
     {
       "rank": 9,
-      "slug": "viking",
-      "word": "Viking",
-      "score": 86,
-      "reason": "rising_search",
+      "slug": "league",
+      "word": "league",
+      "score": 79,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "panthers vs vikings"
+        "uefa champions league",
+        "champions league",
+        "champions league schedule"
       ]
     }
   ],
