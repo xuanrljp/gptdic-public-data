@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T05:28:23.691Z",
-  "date": "2026-12-09",
-  "expires_at": "2026-12-11T05:28:23.691Z",
+  "generated_at": "2026-12-11T07:26:57.804Z",
+  "date": "2026-12-10",
+  "expires_at": "2026-12-12T07:26:57.804Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,19 +16,29 @@
   "items": [
     {
       "rank": 1,
-      "slug": "forecast",
-      "word": "forecast",
-      "score": 96,
+      "slug": "hair",
+      "word": "hair",
+      "score": 90,
       "reason": "top_search",
       "matched_terms": [
-        "noaa heavy snow forecast"
+        "taylor swift new hairstyle"
       ]
     },
     {
       "rank": 2,
+      "slug": "swift",
+      "word": "swift",
+      "score": 90,
+      "reason": "top_search",
+      "matched_terms": [
+        "taylor swift new hairstyle"
+      ]
+    },
+    {
+      "rank": 3,
       "slug": "spur",
       "word": "spur",
-      "score": 88,
+      "score": 85,
       "reason": "rising_search",
       "matched_terms": [
         "spurs",
@@ -36,29 +46,19 @@
       ]
     },
     {
-      "rank": 3,
-      "slug": "mill",
-      "word": "mill",
-      "score": 87,
-      "reason": "rising_search",
-      "matched_terms": [
-        "frank miller"
-      ]
-    },
-    {
       "rank": 4,
-      "slug": "state",
-      "word": "state",
-      "score": 87,
+      "slug": "edge",
+      "word": "edge",
+      "score": 85,
       "reason": "rising_search",
       "matched_terms": [
-        "social security card replacement all states"
+        "nasa probe solar system edge"
       ]
     },
     {
       "rank": 5,
-      "slug": "card",
-      "word": "card",
+      "slug": "state",
+      "word": "state",
       "score": 85,
       "reason": "rising_search",
       "matched_terms": [
@@ -67,47 +67,42 @@
     },
     {
       "rank": 6,
-      "slug": "hawk",
-      "word": "hawk",
+      "slug": "airline",
+      "word": "airline",
       "score": 83,
       "reason": "rising_search",
       "matched_terms": [
-        "celtics vs hawks"
+        "american airlines provo exit"
       ]
     },
     {
       "rank": 7,
-      "slug": "cowboy",
-      "word": "cowboy",
-      "score": 82,
+      "slug": "exit",
+      "word": "exit",
+      "score": 83,
       "reason": "rising_search",
       "matched_terms": [
-        "cowboys",
-        "cowboys vs seahawks"
+        "american airlines provo exit"
       ]
     },
     {
       "rank": 8,
-      "slug": "champion",
-      "word": "champion",
-      "score": 79,
-      "reason": "mixed_signal",
+      "slug": "card",
+      "word": "card",
+      "score": 83,
+      "reason": "rising_search",
       "matched_terms": [
-        "uefa champions league",
-        "champions league",
-        "champions league schedule"
+        "social security card replacement all states"
       ]
     },
     {
       "rank": 9,
-      "slug": "league",
-      "word": "league",
-      "score": 79,
-      "reason": "mixed_signal",
+      "slug": "apple",
+      "word": "apple",
+      "score": 81,
+      "reason": "top_search",
       "matched_terms": [
-        "uefa champions league",
-        "champions league",
-        "champions league schedule"
+        "apple iphone lawsuit claim deadline"
       ]
     }
   ],

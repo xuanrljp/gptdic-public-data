@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-11T07:26:57.804Z",
+  "date": "2026-12-10",
+  "expires_at": "2026-12-12T07:26:57.804Z",
+  "source": {
+    "provider": "google_trends",
+    "dataset": "bigquery-public-data.google_trends",
+    "region": "US",
+    "tables": [
+      "top_terms",
+      "top_rising_terms"
+    ],
+    "attribution": "Data source: Google Trends"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "slug": "hair",
+      "word": "hair",
+      "score": 90,
+      "reason": "top_search",
+      "matched_terms": [
+        "taylor swift new hairstyle"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "swift",
+      "word": "swift",
+      "score": 90,
+      "reason": "top_search",
+      "matched_terms": [
+        "taylor swift new hairstyle"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "spur",
+      "word": "spur",
+      "score": 85,
+      "reason": "rising_search",
+      "matched_terms": [
+        "spurs",
+        "spurs vs grizzlies"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "edge",
+      "word": "edge",
+      "score": 85,
+      "reason": "rising_search",
+      "matched_terms": [
+        "nasa probe solar system edge"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "state",
+      "word": "state",
+      "score": 85,
+      "reason": "rising_search",
+      "matched_terms": [
+        "social security card replacement all states"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "airline",
+      "word": "airline",
+      "score": 83,
+      "reason": "rising_search",
+      "matched_terms": [
+        "american airlines provo exit"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "exit",
+      "word": "exit",
+      "score": 83,
+      "reason": "rising_search",
+      "matched_terms": [
+        "american airlines provo exit"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "card",
+      "word": "card",
+      "score": 83,
+      "reason": "rising_search",
+      "matched_terms": [
+        "social security card replacement all states"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "apple",
+      "word": "apple",
+      "score": 81,
+      "reason": "top_search",
+      "matched_terms": [
+        "apple iphone lawsuit claim deadline"
+      ]
+    }
+  ],
+  "fallback_used": false
+}
