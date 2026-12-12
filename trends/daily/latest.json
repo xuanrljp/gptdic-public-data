@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T07:26:57.804Z",
-  "date": "2026-12-10",
-  "expires_at": "2026-12-12T07:26:57.804Z",
+  "generated_at": "2026-12-12T07:23:15.344Z",
+  "date": "2026-12-11",
+  "expires_at": "2026-12-13T07:23:15.344Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,93 +16,99 @@
   "items": [
     {
       "rank": 1,
-      "slug": "hair",
-      "word": "hair",
-      "score": 90,
-      "reason": "top_search",
+      "slug": "game",
+      "word": "game",
+      "score": 95,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "taylor swift new hairstyle"
+        "game awards",
+        "vikings game",
+        "steam free games december 11",
+        "game awards 2026"
       ]
     },
     {
       "rank": 2,
-      "slug": "swift",
-      "word": "swift",
-      "score": 90,
-      "reason": "top_search",
+      "slug": "monkey",
+      "word": "monkey",
+      "score": 92,
+      "reason": "rising_search",
       "matched_terms": [
-        "taylor swift new hairstyle"
+        "did punch the monkey die",
+        "punch the monkey"
       ]
     },
     {
       "rank": 3,
-      "slug": "spur",
-      "word": "spur",
-      "score": 85,
+      "slug": "punch",
+      "word": "punch",
+      "score": 92,
       "reason": "rising_search",
       "matched_terms": [
-        "spurs",
-        "spurs vs grizzlies"
+        "did punch the monkey die",
+        "punch the monkey"
       ]
     },
     {
       "rank": 4,
-      "slug": "edge",
-      "word": "edge",
-      "score": 85,
+      "slug": "viking",
+      "word": "Viking",
+      "score": 90,
       "reason": "rising_search",
       "matched_terms": [
-        "nasa probe solar system edge"
+        "vikings game",
+        "vikings",
+        "vikings vs patriots"
       ]
     },
     {
       "rank": 5,
-      "slug": "state",
-      "word": "state",
-      "score": 85,
-      "reason": "rising_search",
+      "slug": "time",
+      "word": "time",
+      "score": 89,
+      "reason": "top_search",
       "matched_terms": [
-        "social security card replacement all states"
+        "what time is the tyson fury fight"
       ]
     },
     {
       "rank": 6,
-      "slug": "airline",
-      "word": "airline",
-      "score": 83,
-      "reason": "rising_search",
+      "slug": "december",
+      "word": "December",
+      "score": 89,
+      "reason": "top_search",
       "matched_terms": [
-        "american airlines provo exit"
+        "steam free games december 11"
       ]
     },
     {
       "rank": 7,
-      "slug": "exit",
-      "word": "exit",
-      "score": 83,
+      "slug": "wade",
+      "word": "wade",
+      "score": 88,
       "reason": "rising_search",
       "matched_terms": [
-        "american airlines provo exit"
+        "zaire wade"
       ]
     },
     {
       "rank": 8,
-      "slug": "card",
-      "word": "card",
-      "score": 83,
+      "slug": "check",
+      "word": "check",
+      "score": 87,
       "reason": "rising_search",
       "matched_terms": [
-        "social security card replacement all states"
+        "no ssi check january 2027"
       ]
     },
     {
       "rank": 9,
-      "slug": "apple",
-      "word": "apple",
-      "score": 81,
+      "slug": "movie",
+      "word": "movie",
+      "score": 84,
       "reason": "top_search",
       "matched_terms": [
-        "apple iphone lawsuit claim deadline"
+        "worst movies of 2026"
       ]
     }
   ],

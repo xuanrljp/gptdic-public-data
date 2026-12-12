@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12T07:23:15.344Z",
+  "date": "2026-12-11",
+  "expires_at": "2026-12-13T07:23:15.344Z",
+  "source": {
+    "provider": "google_trends",
+    "dataset": "bigquery-public-data.google_trends",
+    "region": "US",
+    "tables": [
+      "top_terms",
+      "top_rising_terms"
+    ],
+    "attribution": "Data source: Google Trends"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "slug": "game",
+      "word": "game",
+      "score": 95,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "game awards",
+        "vikings game",
+        "steam free games december 11",
+        "game awards 2026"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "monkey",
+      "word": "monkey",
+      "score": 92,
+      "reason": "rising_search",
+      "matched_terms": [
+        "did punch the monkey die",
+        "punch the monkey"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "punch",
+      "word": "punch",
+      "score": 92,
+      "reason": "rising_search",
+      "matched_terms": [
+        "did punch the monkey die",
+        "punch the monkey"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "viking",
+      "word": "Viking",
+      "score": 90,
+      "reason": "rising_search",
+      "matched_terms": [
+        "vikings game",
+        "vikings",
+        "vikings vs patriots"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "time",
+      "word": "time",
+      "score": 89,
+      "reason": "top_search",
+      "matched_terms": [
+        "what time is the tyson fury fight"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "december",
+      "word": "December",
+      "score": 89,
+      "reason": "top_search",
+      "matched_terms": [
+        "steam free games december 11"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "wade",
+      "word": "wade",
+      "score": 88,
+      "reason": "rising_search",
+      "matched_terms": [
+        "zaire wade"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "check",
+      "word": "check",
+      "score": 87,
+      "reason": "rising_search",
+      "matched_terms": [
+        "no ssi check january 2027"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "movie",
+      "word": "movie",
+      "score": 84,
+      "reason": "top_search",
+      "matched_terms": [
+        "worst movies of 2026"
+      ]
+    }
+  ],
+  "fallback_used": false
+}
