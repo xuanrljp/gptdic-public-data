@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:23:15.344Z",
-  "date": "2026-12-11",
-  "expires_at": "2026-12-13T07:23:15.344Z",
+  "generated_at": "2026-12-13T05:48:44.297Z",
+  "date": "2026-12-12",
+  "expires_at": "2026-12-14T05:48:44.297Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,99 +16,94 @@
   "items": [
     {
       "rank": 1,
-      "slug": "game",
-      "word": "game",
-      "score": 95,
-      "reason": "mixed_signal",
-      "matched_terms": [
-        "game awards",
-        "vikings game",
-        "steam free games december 11",
-        "game awards 2026"
-      ]
-    },
-    {
-      "rank": 2,
       "slug": "monkey",
       "word": "monkey",
       "score": 92,
       "reason": "rising_search",
       "matched_terms": [
-        "did punch the monkey die",
         "punch the monkey"
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "slug": "punch",
       "word": "punch",
       "score": 92,
       "reason": "rising_search",
       "matched_terms": [
-        "did punch the monkey die",
         "punch the monkey"
       ]
     },
     {
-      "rank": 4,
-      "slug": "viking",
-      "word": "Viking",
-      "score": 90,
-      "reason": "rising_search",
+      "rank": 3,
+      "slug": "race",
+      "word": "race",
+      "score": 92,
+      "reason": "top_search",
       "matched_terms": [
-        "vikings game",
-        "vikings",
-        "vikings vs patriots"
+        "real betis - racing de santander"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "buck",
+      "word": "buck",
+      "score": 89,
+      "reason": "top_search",
+      "matched_terms": [
+        "bucks vs grizzlies"
       ]
     },
     {
       "rank": 5,
-      "slug": "time",
-      "word": "time",
+      "slug": "spur",
+      "word": "spur",
       "score": 89,
-      "reason": "top_search",
+      "reason": "rising_search",
       "matched_terms": [
-        "what time is the tyson fury fight"
+        "spurs vs celtics"
       ]
     },
     {
       "rank": 6,
-      "slug": "december",
-      "word": "December",
-      "score": 89,
-      "reason": "top_search",
+      "slug": "game",
+      "word": "game",
+      "score": 88,
+      "reason": "rising_search",
       "matched_terms": [
-        "steam free games december 11"
+        "steam free games december 11",
+        "army navy game"
       ]
     },
     {
       "rank": 7,
-      "slug": "wade",
-      "word": "wade",
-      "score": 88,
+      "slug": "viking",
+      "word": "Viking",
+      "score": 87,
       "reason": "rising_search",
       "matched_terms": [
-        "zaire wade"
+        "vikings vs patriots",
+        "vikings"
       ]
     },
     {
       "rank": 8,
-      "slug": "check",
-      "word": "check",
-      "score": 87,
-      "reason": "rising_search",
+      "slug": "lightning",
+      "word": "lightning",
+      "score": 85,
+      "reason": "top_search",
       "matched_terms": [
-        "no ssi check january 2027"
+        "penguins vs lightning"
       ]
     },
     {
       "rank": 9,
-      "slug": "movie",
-      "word": "movie",
-      "score": 84,
+      "slug": "penguin",
+      "word": "penguin",
+      "score": 85,
       "reason": "top_search",
       "matched_terms": [
-        "worst movies of 2026"
+        "penguins vs lightning"
       ]
     }
   ],
