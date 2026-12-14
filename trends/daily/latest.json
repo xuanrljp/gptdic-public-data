@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T05:48:44.297Z",
-  "date": "2026-12-12",
-  "expires_at": "2026-12-14T05:48:44.297Z",
+  "generated_at": "2026-12-14T05:25:53.069Z",
+  "date": "2026-12-13",
+  "expires_at": "2026-12-15T05:25:53.069Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,94 +16,94 @@
   "items": [
     {
       "rank": 1,
-      "slug": "monkey",
-      "word": "monkey",
-      "score": 92,
-      "reason": "rising_search",
+      "slug": "bear",
+      "word": "bear",
+      "score": 95,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "punch the monkey"
+        "bears vs dolphins",
+        "bears"
       ]
     },
     {
       "rank": 2,
-      "slug": "punch",
-      "word": "punch",
-      "score": 92,
+      "slug": "pass",
+      "word": "pass",
+      "score": 93,
       "reason": "rising_search",
       "matched_terms": [
-        "punch the monkey"
+        "cheers actor tim cunningham passes"
       ]
     },
     {
       "rank": 3,
-      "slug": "race",
-      "word": "race",
-      "score": 92,
-      "reason": "top_search",
+      "slug": "major",
+      "word": "major",
+      "score": 91,
+      "reason": "rising_search",
       "matched_terms": [
-        "real betis - racing de santander"
+        "lee majors"
       ]
     },
     {
       "rank": 4,
-      "slug": "buck",
-      "word": "buck",
+      "slug": "dolphin",
+      "word": "dolphin",
       "score": 89,
-      "reason": "top_search",
+      "reason": "rising_search",
       "matched_terms": [
-        "bucks vs grizzlies"
+        "bears vs dolphins"
       ]
     },
     {
       "rank": 5,
-      "slug": "spur",
-      "word": "spur",
-      "score": 89,
+      "slug": "jet",
+      "word": "jet",
+      "score": 86,
       "reason": "rising_search",
       "matched_terms": [
-        "spurs vs celtics"
+        "broncos vs jets"
       ]
     },
     {
       "rank": 6,
-      "slug": "game",
-      "word": "game",
-      "score": 88,
+      "slug": "eagle",
+      "word": "eagle",
+      "score": 85,
       "reason": "rising_search",
       "matched_terms": [
-        "steam free games december 11",
-        "army navy game"
+        "colts vs eagles"
       ]
     },
     {
       "rank": 7,
-      "slug": "viking",
-      "word": "Viking",
-      "score": 87,
+      "slug": "brown",
+      "word": "brown",
+      "score": 83,
       "reason": "rising_search",
       "matched_terms": [
-        "vikings vs patriots",
-        "vikings"
+        "falcons vs browns"
       ]
     },
     {
       "rank": 8,
-      "slug": "lightning",
-      "word": "lightning",
-      "score": 85,
-      "reason": "top_search",
+      "slug": "lion",
+      "word": "lion",
+      "score": 81,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "penguins vs lightning"
+        "titans vs lions",
+        "lions"
       ]
     },
     {
       "rank": 9,
-      "slug": "penguin",
-      "word": "penguin",
-      "score": 85,
+      "slug": "palace",
+      "word": "palace",
+      "score": 79,
       "reason": "top_search",
       "matched_terms": [
-        "penguins vs lightning"
+        "palace vs man utd"
       ]
     }
   ],
