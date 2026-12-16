@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T07:16:34.399Z",
+  "generated_at": "2026-12-16T22:29:47.497Z",
   "date": "2026-12-15",
-  "expires_at": "2026-12-17T07:16:34.399Z",
+  "expires_at": "2026-12-17T22:29:47.497Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
