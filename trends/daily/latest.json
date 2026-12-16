@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T11:50:08.961Z",
-  "date": "2026-12-14",
-  "expires_at": "2026-12-16T11:50:08.961Z",
+  "generated_at": "2026-12-16T07:16:34.399Z",
+  "date": "2026-12-15",
+  "expires_at": "2026-12-17T07:16:34.399Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,94 +16,93 @@
   "items": [
     {
       "rank": 1,
-      "slug": "hull",
-      "word": "hull",
-      "score": 97,
+      "slug": "recall",
+      "word": "recall",
+      "score": 99,
       "reason": "top_search",
       "matched_terms": [
-        "hull vs spurs",
-        "hull city"
+        "bread recall aluminum contamination"
       ]
     },
     {
       "rank": 2,
-      "slug": "spur",
-      "word": "spur",
-      "score": 97,
-      "reason": "mixed_signal",
+      "slug": "bread",
+      "word": "bread",
+      "score": 93,
+      "reason": "top_search",
       "matched_terms": [
-        "clippers vs spurs",
-        "hull vs spurs"
+        "bread recall aluminum contamination"
       ]
     },
     {
       "rank": 3,
-      "slug": "drop",
-      "word": "drop",
-      "score": 97,
-      "reason": "top_search",
-      "matched_terms": [
-        "hunger games prequel dropped theaters"
-      ]
-    },
-    {
-      "rank": 4,
-      "slug": "game",
-      "word": "game",
-      "score": 97,
-      "reason": "top_search",
-      "matched_terms": [
-        "hunger games prequel dropped theaters"
-      ]
-    },
-    {
-      "rank": 5,
-      "slug": "bear",
-      "word": "bear",
-      "score": 93,
-      "reason": "rising_search",
-      "matched_terms": [
-        "bears vs dolphins"
-      ]
-    },
-    {
-      "rank": 6,
       "slug": "bill",
       "word": "bill",
-      "score": 92,
+      "score": 88,
       "reason": "rising_search",
       "matched_terms": [
         "bills vs packers"
       ]
     },
     {
-      "rank": 7,
-      "slug": "giant",
-      "word": "giant",
-      "score": 92,
+      "rank": 4,
+      "slug": "football",
+      "word": "football",
+      "score": 87,
       "reason": "rising_search",
       "matched_terms": [
-        "giants vs seahawks"
+        "monday night football"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "market",
+      "word": "market",
+      "score": 86,
+      "reason": "top_search",
+      "matched_terms": [
+        "kevin o'leary housing market advice"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "join",
+      "word": "join",
+      "score": 83,
+      "reason": "rising_search",
+      "matched_terms": [
+        "gimkit join",
+        "blooket join"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "doom",
+      "word": "doom",
+      "score": 82,
+      "reason": "top_search",
+      "matched_terms": [
+        "avengers doomsday mixed opinions"
       ]
     },
     {
       "rank": 8,
-      "slug": "major",
-      "word": "major",
-      "score": 91,
+      "slug": "monday",
+      "word": "Monday",
+      "score": 81,
       "reason": "rising_search",
       "matched_terms": [
-        "lee majors"
+        "monday night football"
       ]
     },
     {
       "rank": 9,
-      "slug": "card",
-      "word": "card",
-      "score": 91,
-      "reason": "top_search",
+      "slug": "rocket",
+      "word": "rocket",
+      "score": 79,
+      "reason": "rising_search",
       "matched_terms": [
-        "mtg commander banned cards"
+        "knicks vs rockets"
       ]
     }
   ],
