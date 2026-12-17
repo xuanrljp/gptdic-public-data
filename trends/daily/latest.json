@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T22:29:47.497Z",
-  "date": "2026-12-15",
-  "expires_at": "2026-12-17T22:29:47.497Z",
+  "generated_at": "2026-12-17T19:30:44.234Z",
+  "date": "2026-12-16",
+  "expires_at": "2026-12-18T19:30:44.234Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,93 +16,94 @@
   "items": [
     {
       "rank": 1,
-      "slug": "recall",
-      "word": "recall",
-      "score": 99,
+      "slug": "palace",
+      "word": "palace",
+      "score": 93,
       "reason": "top_search",
       "matched_terms": [
-        "bread recall aluminum contamination"
+        "palace vs sunderland"
       ]
     },
     {
       "rank": 2,
-      "slug": "bread",
-      "word": "bread",
-      "score": 93,
-      "reason": "top_search",
+      "slug": "spur",
+      "word": "spur",
+      "score": 89,
+      "reason": "rising_search",
       "matched_terms": [
-        "bread recall aluminum contamination"
+        "spurs vs cavaliers"
       ]
     },
     {
       "rank": 3,
-      "slug": "bill",
-      "word": "bill",
-      "score": 88,
+      "slug": "can",
+      "word": "can",
+      "score": 87,
       "reason": "rising_search",
       "matched_terms": [
-        "bills vs packers"
+        "fda walmart canned food recall"
       ]
     },
     {
       "rank": 4,
-      "slug": "football",
-      "word": "football",
+      "slug": "recall",
+      "word": "recall",
       "score": 87,
       "reason": "rising_search",
       "matched_terms": [
-        "monday night football"
+        "fda walmart canned food recall"
       ]
     },
     {
       "rank": 5,
-      "slug": "market",
-      "word": "market",
-      "score": 86,
-      "reason": "top_search",
+      "slug": "refund",
+      "word": "refund",
+      "score": 85,
+      "reason": "rising_search",
       "matched_terms": [
-        "kevin o'leary housing market advice"
+        "irs adoption tax credit refunds"
       ]
     },
     {
       "rank": 6,
-      "slug": "join",
-      "word": "join",
-      "score": 83,
+      "slug": "food",
+      "word": "food",
+      "score": 81,
       "reason": "rising_search",
       "matched_terms": [
-        "gimkit join",
-        "blooket join"
+        "fda walmart canned food recall"
       ]
     },
     {
       "rank": 7,
       "slug": "doom",
       "word": "doom",
-      "score": 82,
-      "reason": "top_search",
+      "score": 81,
+      "reason": "rising_search",
       "matched_terms": [
-        "avengers doomsday mixed opinions"
+        "doomsday reviews",
+        "avengers doomsday",
+        "avengers doomsday rotten tomatoes"
       ]
     },
     {
       "rank": 8,
-      "slug": "monday",
-      "word": "Monday",
+      "slug": "review",
+      "word": "review",
       "score": 81,
       "reason": "rising_search",
       "matched_terms": [
-        "monday night football"
+        "doomsday reviews"
       ]
     },
     {
       "rank": 9,
-      "slug": "rocket",
-      "word": "rocket",
-      "score": 79,
+      "slug": "trail",
+      "word": "trail",
+      "score": 80,
       "reason": "rising_search",
       "matched_terms": [
-        "knicks vs rockets"
+        "nuggets vs trail blazers"
       ]
     }
   ],
