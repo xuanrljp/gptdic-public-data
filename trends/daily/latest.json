@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T19:30:44.234Z",
-  "date": "2026-12-16",
-  "expires_at": "2026-12-18T19:30:44.234Z",
+  "generated_at": "2026-12-18T19:28:50.212Z",
+  "date": "2026-12-17",
+  "expires_at": "2026-12-19T19:28:50.212Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,59 +16,60 @@
   "items": [
     {
       "rank": 1,
-      "slug": "palace",
-      "word": "palace",
-      "score": 93,
-      "reason": "top_search",
+      "slug": "spur",
+      "word": "spur",
+      "score": 90,
+      "reason": "rising_search",
       "matched_terms": [
-        "palace vs sunderland"
+        "spurs vs cavaliers",
+        "spurs vs raptors"
       ]
     },
     {
       "rank": 2,
-      "slug": "spur",
-      "word": "spur",
+      "slug": "charge",
+      "word": "charge",
       "score": 89,
-      "reason": "rising_search",
+      "reason": "top_search",
       "matched_terms": [
-        "spurs vs cavaliers"
+        "fraudulent security clearances scheme charges"
       ]
     },
     {
       "rank": 3,
-      "slug": "can",
-      "word": "can",
-      "score": 87,
-      "reason": "rising_search",
+      "slug": "scheme",
+      "word": "scheme",
+      "score": 89,
+      "reason": "top_search",
       "matched_terms": [
-        "fda walmart canned food recall"
+        "fraudulent security clearances scheme charges"
       ]
     },
     {
       "rank": 4,
-      "slug": "recall",
-      "word": "recall",
-      "score": 87,
+      "slug": "hair",
+      "word": "hair",
+      "score": 82,
+      "reason": "top_search",
+      "matched_terms": [
+        "tossi hair care"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "can",
+      "word": "can",
+      "score": 80,
       "reason": "rising_search",
       "matched_terms": [
         "fda walmart canned food recall"
       ]
     },
     {
-      "rank": 5,
-      "slug": "refund",
-      "word": "refund",
-      "score": 85,
-      "reason": "rising_search",
-      "matched_terms": [
-        "irs adoption tax credit refunds"
-      ]
-    },
-    {
       "rank": 6,
-      "slug": "food",
-      "word": "food",
-      "score": 81,
+      "slug": "recall",
+      "word": "recall",
+      "score": 80,
       "reason": "rising_search",
       "matched_terms": [
         "fda walmart canned food recall"
@@ -78,32 +79,35 @@
       "rank": 7,
       "slug": "doom",
       "word": "doom",
-      "score": 81,
-      "reason": "rising_search",
+      "score": 78,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "doomsday reviews",
+        "how many post credit scenes in doomsday",
         "avengers doomsday",
-        "avengers doomsday rotten tomatoes"
-      ]
-    },
-    {
-      "rank": 8,
-      "slug": "review",
-      "word": "review",
-      "score": 81,
-      "reason": "rising_search",
-      "matched_terms": [
+        "doomsday",
+        "doomsday rotten tomatoes",
         "doomsday reviews"
       ]
     },
     {
-      "rank": 9,
-      "slug": "trail",
-      "word": "trail",
-      "score": 80,
+      "rank": 8,
+      "slug": "tomato",
+      "word": "tomato",
+      "score": 78,
       "reason": "rising_search",
       "matched_terms": [
-        "nuggets vs trail blazers"
+        "rotten tomatoes",
+        "doomsday rotten tomatoes"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "syrup",
+      "word": "syrup",
+      "score": 77,
+      "reason": "rising_search",
+      "matched_terms": [
+        "syrup city park"
       ]
     }
   ],

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-18T19:28:50.212Z",
+  "date": "2026-12-17",
+  "expires_at": "2026-12-19T19:28:50.212Z",
+  "source": {
+    "provider": "google_trends",
+    "dataset": "bigquery-public-data.google_trends",
+    "region": "US",
+    "tables": [
+      "top_terms",
+      "top_rising_terms"
+    ],
+    "attribution": "Data source: Google Trends"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "slug": "spur",
+      "word": "spur",
+      "score": 90,
+      "reason": "rising_search",
+      "matched_terms": [
+        "spurs vs cavaliers",
+        "spurs vs raptors"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "charge",
+      "word": "charge",
+      "score": 89,
+      "reason": "top_search",
+      "matched_terms": [
+        "fraudulent security clearances scheme charges"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "scheme",
+      "word": "scheme",
+      "score": 89,
+      "reason": "top_search",
+      "matched_terms": [
+        "fraudulent security clearances scheme charges"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "hair",
+      "word": "hair",
+      "score": 82,
+      "reason": "top_search",
+      "matched_terms": [
+        "tossi hair care"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "can",
+      "word": "can",
+      "score": 80,
+      "reason": "rising_search",
+      "matched_terms": [
+        "fda walmart canned food recall"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "recall",
+      "word": "recall",
+      "score": 80,
+      "reason": "rising_search",
+      "matched_terms": [
+        "fda walmart canned food recall"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "doom",
+      "word": "doom",
+      "score": 78,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "how many post credit scenes in doomsday",
+        "avengers doomsday",
+        "doomsday",
+        "doomsday rotten tomatoes",
+        "doomsday reviews"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "tomato",
+      "word": "tomato",
+      "score": 78,
+      "reason": "rising_search",
+      "matched_terms": [
+        "rotten tomatoes",
+        "doomsday rotten tomatoes"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "syrup",
+      "word": "syrup",
+      "score": 77,
+      "reason": "rising_search",
+      "matched_terms": [
+        "syrup city park"
+      ]
+    }
+  ],
+  "fallback_used": false
+}
