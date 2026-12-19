@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T19:28:50.212Z",
-  "date": "2026-12-17",
-  "expires_at": "2026-12-19T19:28:50.212Z",
+  "generated_at": "2026-12-19T18:59:45.081Z",
+  "date": "2026-12-18",
+  "expires_at": "2026-12-20T18:59:45.081Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,98 +16,96 @@
   "items": [
     {
       "rank": 1,
-      "slug": "spur",
-      "word": "spur",
-      "score": 90,
-      "reason": "rising_search",
+      "slug": "football",
+      "word": "football",
+      "score": 87,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "spurs vs cavaliers",
-        "spurs vs raptors"
+        "college football",
+        "alabama football",
+        "uconn football",
+        "thursday night football"
       ]
     },
     {
       "rank": 2,
-      "slug": "charge",
-      "word": "charge",
-      "score": 89,
-      "reason": "top_search",
+      "slug": "game",
+      "word": "game",
+      "score": 86,
+      "reason": "rising_search",
       "matched_terms": [
-        "fraudulent security clearances scheme charges"
+        "49ers game"
       ]
     },
     {
       "rank": 3,
-      "slug": "scheme",
-      "word": "scheme",
-      "score": 89,
+      "slug": "move",
+      "word": "move",
+      "score": 83,
       "reason": "top_search",
       "matched_terms": [
-        "fraudulent security clearances scheme charges"
+        "marlo thomas moves after phil donahue"
       ]
     },
     {
       "rank": 4,
-      "slug": "hair",
-      "word": "hair",
-      "score": 82,
+      "slug": "earthquake",
+      "word": "earthquake",
+      "score": 81,
       "reason": "top_search",
       "matched_terms": [
-        "tossi hair care"
+        "japan earthquakes"
       ]
     },
     {
       "rank": 5,
-      "slug": "can",
-      "word": "can",
-      "score": 80,
-      "reason": "rising_search",
+      "slug": "lord",
+      "word": "lord",
+      "score": 81,
+      "reason": "top_search",
       "matched_terms": [
-        "fda walmart canned food recall"
+        "kith lord of the rings"
       ]
     },
     {
       "rank": 6,
-      "slug": "recall",
-      "word": "recall",
-      "score": 80,
-      "reason": "rising_search",
+      "slug": "ring",
+      "word": "ring",
+      "score": 81,
+      "reason": "top_search",
       "matched_terms": [
-        "fda walmart canned food recall"
+        "kith lord of the rings"
       ]
     },
     {
       "rank": 7,
-      "slug": "doom",
-      "word": "doom",
-      "score": 78,
-      "reason": "mixed_signal",
+      "slug": "thursday",
+      "word": "Thursday",
+      "score": 81,
+      "reason": "rising_search",
       "matched_terms": [
-        "how many post credit scenes in doomsday",
-        "avengers doomsday",
-        "doomsday",
-        "doomsday rotten tomatoes",
-        "doomsday reviews"
+        "thursday night football"
       ]
     },
     {
       "rank": 8,
-      "slug": "tomato",
-      "word": "tomato",
-      "score": 78,
-      "reason": "rising_search",
+      "slug": "inter",
+      "word": "inter",
+      "score": 80,
+      "reason": "top_search",
       "matched_terms": [
-        "rotten tomatoes",
-        "doomsday rotten tomatoes"
+        "lecce vs inter",
+        "lecce - inter"
       ]
     },
     {
       "rank": 9,
-      "slug": "syrup",
-      "word": "syrup",
-      "score": 77,
+      "slug": "doom",
+      "word": "doom",
+      "score": 74,
       "reason": "rising_search",
       "matched_terms": [
-        "syrup city park"
+        "doomsday"
       ]
     }
   ],

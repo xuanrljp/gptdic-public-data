@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-19T18:59:45.081Z",
+  "date": "2026-12-18",
+  "expires_at": "2026-12-20T18:59:45.081Z",
+  "source": {
+    "provider": "google_trends",
+    "dataset": "bigquery-public-data.google_trends",
+    "region": "US",
+    "tables": [
+      "top_terms",
+      "top_rising_terms"
+    ],
+    "attribution": "Data source: Google Trends"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "slug": "football",
+      "word": "football",
+      "score": 87,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "college football",
+        "alabama football",
+        "uconn football",
+        "thursday night football"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "game",
+      "word": "game",
+      "score": 86,
+      "reason": "rising_search",
+      "matched_terms": [
+        "49ers game"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "move",
+      "word": "move",
+      "score": 83,
+      "reason": "top_search",
+      "matched_terms": [
+        "marlo thomas moves after phil donahue"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "earthquake",
+      "word": "earthquake",
+      "score": 81,
+      "reason": "top_search",
+      "matched_terms": [
+        "japan earthquakes"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "lord",
+      "word": "lord",
+      "score": 81,
+      "reason": "top_search",
+      "matched_terms": [
+        "kith lord of the rings"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "ring",
+      "word": "ring",
+      "score": 81,
+      "reason": "top_search",
+      "matched_terms": [
+        "kith lord of the rings"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "thursday",
+      "word": "Thursday",
+      "score": 81,
+      "reason": "rising_search",
+      "matched_terms": [
+        "thursday night football"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "inter",
+      "word": "inter",
+      "score": 80,
+      "reason": "top_search",
+      "matched_terms": [
+        "lecce vs inter",
+        "lecce - inter"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "doom",
+      "word": "doom",
+      "score": 74,
+      "reason": "rising_search",
+      "matched_terms": [
+        "doomsday"
+      ]
+    }
+  ],
+  "fallback_used": false
+}
