@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T18:59:45.081Z",
-  "date": "2026-12-18",
-  "expires_at": "2026-12-20T18:59:45.081Z",
+  "generated_at": "2026-12-20T19:02:42.348Z",
+  "date": "2026-12-19",
+  "expires_at": "2026-12-21T19:02:42.348Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -18,94 +18,98 @@
       "rank": 1,
       "slug": "football",
       "word": "football",
-      "score": 87,
+      "score": 93,
       "reason": "mixed_signal",
       "matched_terms": [
-        "college football",
-        "alabama football",
-        "uconn football",
-        "thursday night football"
+        "college football today",
+        "alabama football bowl game criticism",
+        "iowa football",
+        "tennessee football",
+        "indiana football"
       ]
     },
     {
       "rank": 2,
       "slug": "game",
       "word": "game",
-      "score": 86,
-      "reason": "rising_search",
+      "score": 93,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "49ers game"
+        "byu game",
+        "alabama football bowl game criticism",
+        "saturday nfl games"
       ]
     },
     {
       "rank": 3,
-      "slug": "move",
-      "word": "move",
-      "score": 83,
+      "slug": "change",
+      "word": "change",
+      "score": 90,
       "reason": "top_search",
       "matched_terms": [
-        "marlo thomas moves after phil donahue"
+        "landman season 3 cast changes"
       ]
     },
     {
       "rank": 4,
-      "slug": "earthquake",
-      "word": "earthquake",
-      "score": 81,
+      "slug": "season",
+      "word": "season",
+      "score": 90,
       "reason": "top_search",
       "matched_terms": [
-        "japan earthquakes"
+        "landman season 3 cast changes"
       ]
     },
     {
       "rank": 5,
-      "slug": "lord",
-      "word": "lord",
-      "score": 81,
-      "reason": "top_search",
+      "slug": "spur",
+      "word": "spur",
+      "score": 90,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "kith lord of the rings"
+        "bulls vs spurs",
+        "liverpool vs spurs"
       ]
     },
     {
       "rank": 6,
-      "slug": "ring",
-      "word": "ring",
-      "score": 81,
+      "slug": "hull",
+      "word": "hull",
+      "score": 86,
       "reason": "top_search",
       "matched_terms": [
-        "kith lord of the rings"
+        "man city vs hull"
       ]
     },
     {
       "rank": 7,
-      "slug": "thursday",
-      "word": "Thursday",
-      "score": 81,
+      "slug": "wrap",
+      "word": "wrap",
+      "score": 86,
       "reason": "rising_search",
       "matched_terms": [
-        "thursday night football"
+        "roblox wrapped"
       ]
     },
     {
       "rank": 8,
-      "slug": "inter",
-      "word": "inter",
-      "score": 80,
-      "reason": "top_search",
+      "slug": "eagle",
+      "word": "eagle",
+      "score": 85,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "lecce vs inter",
-        "lecce - inter"
+        "eagles vs seahawks",
+        "seahawks vs eagles"
       ]
     },
     {
       "rank": 9,
-      "slug": "doom",
-      "word": "doom",
-      "score": 74,
+      "slug": "recall",
+      "word": "recall",
+      "score": 85,
       "reason": "rising_search",
       "matched_terms": [
-        "doomsday"
+        "walmart food product recalls"
       ]
     }
   ],
