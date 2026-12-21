@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T19:02:42.348Z",
-  "date": "2026-12-19",
-  "expires_at": "2026-12-21T19:02:42.348Z",
+  "generated_at": "2026-12-21T22:22:39.285Z",
+  "date": "2026-12-20",
+  "expires_at": "2026-12-22T22:22:39.285Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,100 +16,96 @@
   "items": [
     {
       "rank": 1,
-      "slug": "football",
-      "word": "football",
-      "score": 93,
-      "reason": "mixed_signal",
+      "slug": "bear",
+      "word": "bear",
+      "score": 94,
+      "reason": "rising_search",
       "matched_terms": [
-        "college football today",
-        "alabama football bowl game criticism",
-        "iowa football",
-        "tennessee football",
-        "indiana football"
+        "bears vs bills",
+        "bills vs bears"
       ]
     },
     {
       "rank": 2,
-      "slug": "game",
-      "word": "game",
-      "score": 93,
-      "reason": "mixed_signal",
-      "matched_terms": [
-        "byu game",
-        "alabama football bowl game criticism",
-        "saturday nfl games"
-      ]
-    },
-    {
-      "rank": 3,
-      "slug": "change",
-      "word": "change",
-      "score": 90,
-      "reason": "top_search",
-      "matched_terms": [
-        "landman season 3 cast changes"
-      ]
-    },
-    {
-      "rank": 4,
-      "slug": "season",
-      "word": "season",
-      "score": 90,
-      "reason": "top_search",
-      "matched_terms": [
-        "landman season 3 cast changes"
-      ]
-    },
-    {
-      "rank": 5,
-      "slug": "spur",
-      "word": "spur",
-      "score": 90,
-      "reason": "mixed_signal",
-      "matched_terms": [
-        "bulls vs spurs",
-        "liverpool vs spurs"
-      ]
-    },
-    {
-      "rank": 6,
-      "slug": "hull",
-      "word": "hull",
-      "score": 86,
-      "reason": "top_search",
-      "matched_terms": [
-        "man city vs hull"
-      ]
-    },
-    {
-      "rank": 7,
-      "slug": "wrap",
-      "word": "wrap",
-      "score": 86,
-      "reason": "rising_search",
-      "matched_terms": [
-        "roblox wrapped"
-      ]
-    },
-    {
-      "rank": 8,
       "slug": "eagle",
       "word": "eagle",
-      "score": 85,
-      "reason": "mixed_signal",
+      "score": 92,
+      "reason": "rising_search",
       "matched_terms": [
-        "eagles vs seahawks",
         "seahawks vs eagles"
       ]
     },
     {
-      "rank": 9,
-      "slug": "recall",
-      "word": "recall",
-      "score": 85,
+      "rank": 3,
+      "slug": "bill",
+      "word": "bill",
+      "score": 88,
       "reason": "rising_search",
       "matched_terms": [
-        "walmart food product recalls"
+        "bears vs bills",
+        "bills vs bears"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "panther",
+      "word": "panther",
+      "score": 85,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "bengals vs panthers",
+        "bengals vs carolina panthers"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "giant",
+      "word": "giant",
+      "score": 85,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "browns vs giants",
+        "cleveland browns vs new york giants"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "jet",
+      "word": "jet",
+      "score": 82,
+      "reason": "top_search",
+      "matched_terms": [
+        "jets vs cardinals"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "dolphin",
+      "word": "dolphin",
+      "score": 79,
+      "reason": "rising_search",
+      "matched_terms": [
+        "dolphins vs packers"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "volleyball",
+      "word": "volleyball",
+      "score": 79,
+      "reason": "top_search",
+      "matched_terms": [
+        "pitt vs louisville volleyball"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "cowboy",
+      "word": "cowboy",
+      "score": 78,
+      "reason": "rising_search",
+      "matched_terms": [
+        "cowboys vs rams"
       ]
     }
   ],
