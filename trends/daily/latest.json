@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T20:40:42.994Z",
-  "date": "2026-12-21",
-  "expires_at": "2026-12-23T20:40:42.994Z",
+  "generated_at": "2026-12-23T20:27:07.254Z",
+  "date": "2026-12-22",
+  "expires_at": "2026-12-24T20:27:07.254Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,47 +16,27 @@
   "items": [
     {
       "rank": 1,
-      "slug": "giant",
-      "word": "giant",
-      "score": 94,
+      "slug": "account",
+      "word": "account",
+      "score": 91,
       "reason": "rising_search",
       "matched_terms": [
-        "browns vs giants"
+        "trump accounts",
+        "trump accounts for kids"
       ]
     },
     {
       "rank": 2,
-      "slug": "cowboy",
-      "word": "cowboy",
-      "score": 92,
-      "reason": "rising_search",
+      "slug": "change",
+      "word": "change",
+      "score": 90,
+      "reason": "top_search",
       "matched_terms": [
-        "cowboys vs rams"
+        "costco kirkland signature product changes"
       ]
     },
     {
       "rank": 3,
-      "slug": "cancel",
-      "word": "cancel",
-      "score": 91,
-      "reason": "top_search",
-      "matched_terms": [
-        "military academy cancels kagan visit"
-      ]
-    },
-    {
-      "rank": 4,
-      "slug": "villa",
-      "word": "villa",
-      "score": 90,
-      "reason": "top_search",
-      "matched_terms": [
-        "chelsea - aston villa",
-        "chelsea vs aston villa"
-      ]
-    },
-    {
-      "rank": 5,
       "slug": "lion",
       "word": "lion",
       "score": 89,
@@ -66,45 +46,63 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "slug": "viking",
       "word": "Viking",
       "score": 89,
       "reason": "rising_search",
       "matched_terms": [
-        "vikings game",
-        "lions vs vikings",
-        "vikings"
+        "lions vs vikings"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "brown",
+      "word": "brown",
+      "score": 87,
+      "reason": "top_search",
+      "matched_terms": [
+        "shannon brown"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "legend",
+      "word": "legend",
+      "score": 87,
+      "reason": "top_search",
+      "matched_terms": [
+        "legend of zelda movie"
       ]
     },
     {
       "rank": 7,
-      "slug": "account",
-      "word": "account",
-      "score": 89,
+      "slug": "movie",
+      "word": "movie",
+      "score": 87,
       "reason": "top_search",
       "matched_terms": [
-        "trump accounts"
+        "legend of zelda movie"
       ]
     },
     {
       "rank": 8,
-      "slug": "dolphin",
-      "word": "dolphin",
+      "slug": "mile",
+      "word": "mile",
       "score": 87,
-      "reason": "rising_search",
+      "reason": "top_search",
       "matched_terms": [
-        "dolphins vs packers"
+        "xavier miles"
       ]
     },
     {
       "rank": 9,
-      "slug": "leaf",
-      "word": "leaf",
+      "slug": "restaurant",
+      "word": "restaurant",
       "score": 86,
-      "reason": "top_search",
+      "reason": "rising_search",
       "matched_terms": [
-        "capitals vs maple leafs"
+        "ruby tuesday restaurant closures"
       ]
     }
   ],
