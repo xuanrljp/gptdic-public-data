@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T20:27:48.981Z",
+  "date": "2026-12-23",
+  "expires_at": "2026-12-25T20:27:48.981Z",
+  "source": {
+    "provider": "google_trends",
+    "dataset": "bigquery-public-data.google_trends",
+    "region": "US",
+    "tables": [
+      "top_terms",
+      "top_rising_terms"
+    ],
+    "attribution": "Data source: Google Trends"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "slug": "change",
+      "word": "change",
+      "score": 93,
+      "reason": "top_search",
+      "matched_terms": [
+        "2027 prime-time tv lineup changes"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "movie",
+      "word": "movie",
+      "score": 91,
+      "reason": "rising_search",
+      "matched_terms": [
+        "clint eastwood movies"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "dire",
+      "word": "dire",
+      "score": 90,
+      "reason": "top_search",
+      "matched_terms": [
+        "colossal biosciences dire wolf project"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "wolf",
+      "word": "wolf",
+      "score": 90,
+      "reason": "top_search",
+      "matched_terms": [
+        "colossal biosciences dire wolf project"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "time",
+      "word": "time",
+      "score": 87,
+      "reason": "top_search",
+      "matched_terms": [
+        "2027 prime-time tv lineup changes"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "state",
+      "word": "state",
+      "score": 86,
+      "reason": "top_search",
+      "matched_terms": [
+        "supreme court of the united states"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "restaurant",
+      "word": "restaurant",
+      "score": 85,
+      "reason": "rising_search",
+      "matched_terms": [
+        "ruby tuesday restaurant closures"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "tuesday",
+      "word": "Tuesday",
+      "score": 85,
+      "reason": "rising_search",
+      "matched_terms": [
+        "ruby tuesday restaurant closures"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "piston",
+      "word": "piston",
+      "score": 84,
+      "reason": "rising_search",
+      "matched_terms": [
+        "pistons vs thunder"
+      ]
+    }
+  ],
+  "fallback_used": false
+}
