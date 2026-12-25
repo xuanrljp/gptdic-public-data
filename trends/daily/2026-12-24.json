@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-25T20:24:25.861Z",
+  "date": "2026-12-24",
+  "expires_at": "2026-12-26T20:24:25.861Z",
+  "source": {
+    "provider": "google_trends",
+    "dataset": "bigquery-public-data.google_trends",
+    "region": "US",
+    "tables": [
+      "top_terms",
+      "top_rising_terms"
+    ],
+    "attribution": "Data source: Google Trends"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "slug": "change",
+      "word": "change",
+      "score": 99,
+      "reason": "top_search",
+      "matched_terms": [
+        "standard deduction changes 2027"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "do",
+      "word": "do",
+      "score": 97,
+      "reason": "top_search",
+      "matched_terms": [
+        "what time does heb close on christmas eve",
+        "what time does target close today",
+        "what time does walmart close today",
+        "when does harry potter come out"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "hour",
+      "word": "hour",
+      "score": 95,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "walmart christmas eve hours",
+        "target hours",
+        "walmart hours",
+        "dollar general christmas eve hours"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "movie",
+      "word": "movie",
+      "score": 91,
+      "reason": "rising_search",
+      "matched_terms": [
+        "clint eastwood movies"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "time",
+      "word": "time",
+      "score": 91,
+      "reason": "top_search",
+      "matched_terms": [
+        "what time does heb close on christmas eve",
+        "what time does target close today",
+        "what time does walmart close today"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "christmas",
+      "word": "Christmas",
+      "score": 89,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "walmart christmas eve hours",
+        "what time does heb close on christmas eve",
+        "christmas",
+        "christmas 2026",
+        "merry christmas"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "track",
+      "word": "track",
+      "score": 89,
+      "reason": "rising_search",
+      "matched_terms": [
+        "norad santa tracker",
+        "santa tracker"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "season",
+      "word": "season",
+      "score": 88,
+      "reason": "top_search",
+      "matched_terms": [
+        "xo kitty season 4"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "recall",
+      "word": "recall",
+      "score": 87,
+      "reason": "top_search",
+      "matched_terms": [
+        "ford suv toxic fumes recall"
+      ]
+    }
+  ],
+  "fallback_used": false
+}
