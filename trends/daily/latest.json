@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T20:24:25.861Z",
-  "date": "2026-12-24",
-  "expires_at": "2026-12-26T20:24:25.861Z",
+  "generated_at": "2026-12-26T19:16:16.260Z",
+  "date": "2026-12-25",
+  "expires_at": "2026-12-27T19:16:16.260Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,105 +16,111 @@
   "items": [
     {
       "rank": 1,
-      "slug": "change",
-      "word": "change",
-      "score": 99,
-      "reason": "top_search",
+      "slug": "bear",
+      "word": "bear",
+      "score": 97,
+      "reason": "rising_search",
       "matched_terms": [
-        "standard deduction changes 2027"
+        "bears vs packers",
+        "packers vs bears"
       ]
     },
     {
       "rank": 2,
-      "slug": "do",
-      "word": "do",
-      "score": 97,
-      "reason": "top_search",
+      "slug": "eagle",
+      "word": "eagle",
+      "score": 92,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "what time does heb close on christmas eve",
-        "what time does target close today",
-        "what time does walmart close today",
-        "when does harry potter come out"
+        "texans vs eagles",
+        "noah eagle"
       ]
     },
     {
       "rank": 3,
-      "slug": "hour",
-      "word": "hour",
-      "score": 95,
-      "reason": "mixed_signal",
-      "matched_terms": [
-        "walmart christmas eve hours",
-        "target hours",
-        "walmart hours",
-        "dollar general christmas eve hours"
-      ]
-    },
-    {
-      "rank": 4,
-      "slug": "movie",
-      "word": "movie",
-      "score": 91,
-      "reason": "rising_search",
-      "matched_terms": [
-        "clint eastwood movies"
-      ]
-    },
-    {
-      "rank": 5,
-      "slug": "time",
-      "word": "time",
-      "score": 91,
-      "reason": "top_search",
-      "matched_terms": [
-        "what time does heb close on christmas eve",
-        "what time does target close today",
-        "what time does walmart close today"
-      ]
-    },
-    {
-      "rank": 6,
-      "slug": "christmas",
-      "word": "Christmas",
-      "score": 89,
-      "reason": "mixed_signal",
-      "matched_terms": [
-        "walmart christmas eve hours",
-        "what time does heb close on christmas eve",
-        "christmas",
-        "christmas 2026",
-        "merry christmas"
-      ]
-    },
-    {
-      "rank": 7,
       "slug": "track",
       "word": "track",
-      "score": 89,
+      "score": 90,
       "reason": "rising_search",
       "matched_terms": [
         "norad santa tracker",
+        "santa tracker 2026",
+        "norad santa tracker 2026",
         "santa tracker"
       ]
     },
     {
-      "rank": 8,
-      "slug": "season",
-      "word": "season",
+      "rank": 4,
+      "slug": "spur",
+      "word": "spur",
       "score": 88,
+      "reason": "rising_search",
+      "matched_terms": [
+        "spurs vs knicks"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "christmas",
+      "word": "Christmas",
+      "score": 87,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "whats open on christmas day",
+        "grocery stores open on christmas",
+        "is walmart open on christmas day",
+        "what stores are open on christmas day",
+        "stores open on christmas"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "store",
+      "word": "store",
+      "score": 87,
+      "reason": "rising_search",
+      "matched_terms": [
+        "grocery stores open on christmas",
+        "what stores are open on christmas day",
+        "stores open on christmas",
+        "stores open on christmas day",
+        "what stores are open on christmas"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "game",
+      "word": "game",
+      "score": 87,
       "reason": "top_search",
       "matched_terms": [
-        "xo kitty season 4"
+        "football games today",
+        "nfl games today",
+        "nfl games"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "restaurant",
+      "word": "restaurant",
+      "score": 85,
+      "reason": "top_search",
+      "matched_terms": [
+        "restaurants open near me on christmas day"
       ]
     },
     {
       "rank": 9,
-      "slug": "recall",
-      "word": "recall",
-      "score": 87,
-      "reason": "top_search",
+      "slug": "santa",
+      "word": "Santa",
+      "score": 84,
+      "reason": "rising_search",
       "matched_terms": [
-        "ford suv toxic fumes recall"
+        "norad santa tracker",
+        "santa tracker 2026",
+        "norad santa tracker 2026",
+        "santa tracker",
+        "where is santa right now"
       ]
     }
   ],
