@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:03:32.627Z",
-  "date": "2026-12-27",
-  "expires_at": "2026-12-30T00:03:32.627Z",
+  "generated_at": "2026-12-29T21:44:16.204Z",
+  "date": "2026-12-28",
+  "expires_at": "2026-12-30T21:44:16.204Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,98 +16,96 @@
   "items": [
     {
       "rank": 1,
-      "slug": "viking",
-      "word": "Viking",
-      "score": 92,
-      "reason": "rising_search",
+      "slug": "attack",
+      "word": "attack",
+      "score": 100,
+      "reason": "top_search",
       "matched_terms": [
-        "commanders vs vikings",
-        "vikings",
-        "vikings game"
+        "why did the us attack cuba"
       ]
     },
     {
       "rank": 2,
-      "slug": "brown",
-      "word": "brown",
-      "score": 90,
-      "reason": "rising_search",
+      "slug": "army",
+      "word": "army",
+      "score": 96,
+      "reason": "top_search",
       "matched_terms": [
-        "browns vs ravens"
+        "army vs virginia tech"
       ]
     },
     {
       "rank": 3,
-      "slug": "jet",
-      "word": "jet",
-      "score": 89,
-      "reason": "mixed_signal",
+      "slug": "cowboy",
+      "word": "cowboy",
+      "score": 92,
+      "reason": "rising_search",
       "matched_terms": [
-        "jets vs patriots",
-        "patriots vs jets"
+        "jaguars vs cowboys",
+        "cowboys"
       ]
     },
     {
       "rank": 4,
-      "slug": "panther",
-      "word": "panther",
-      "score": 88,
+      "slug": "cuban",
+      "word": "Cuban",
+      "score": 92,
       "reason": "mixed_signal",
       "matched_terms": [
-        "carolina panthers vs pittsburgh steelers",
-        "panthers vs steelers"
+        "cuba",
+        "why did the us attack cuba"
       ]
     },
     {
       "rank": 5,
-      "slug": "dolphin",
-      "word": "dolphin",
-      "score": 84,
-      "reason": "mixed_signal",
+      "slug": "boot",
+      "word": "boot",
+      "score": 91,
+      "reason": "top_search",
       "matched_terms": [
-        "chargers vs dolphins",
-        "nfl standings miami dolphins"
+        "yellowstone actor boots southerland"
       ]
     },
     {
       "rank": 6,
-      "slug": "rocket",
-      "word": "rocket",
-      "score": 83,
-      "reason": "top_search",
+      "slug": "brown",
+      "word": "brown",
+      "score": 90,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "thunder vs rockets"
+        "browns vs ravens",
+        "zac brown"
       ]
     },
     {
       "rank": 7,
-      "slug": "thunder",
-      "word": "thunder",
-      "score": 83,
-      "reason": "mixed_signal",
+      "slug": "knight",
+      "word": "knight",
+      "score": 90,
+      "reason": "top_search",
       "matched_terms": [
-        "thunder vs rockets",
-        "thunder vs timberwolves"
+        "golden knights vs wild"
       ]
     },
     {
       "rank": 8,
-      "slug": "palace",
-      "word": "palace",
-      "score": 83,
+      "slug": "duke",
+      "word": "duke",
+      "score": 89,
       "reason": "top_search",
       "matched_terms": [
-        "palace vs arsenal"
+        "duke vs arizona"
       ]
     },
     {
       "rank": 9,
-      "slug": "draw",
-      "word": "draw",
-      "score": 82,
+      "slug": "christmas",
+      "word": "Christmas",
+      "score": 89,
       "reason": "top_search",
       "matched_terms": [
-        "drew allar"
+        "anna duggar christmas outfit",
+        "kate middleton red manicure christmas"
       ]
     }
   ],
