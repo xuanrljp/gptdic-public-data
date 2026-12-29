@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T19:26:28.568Z",
-  "date": "2026-12-26",
-  "expires_at": "2026-12-28T19:26:28.568Z",
+  "generated_at": "2026-12-29T00:03:32.627Z",
+  "date": "2026-12-27",
+  "expires_at": "2026-12-30T00:03:32.627Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,95 +16,98 @@
   "items": [
     {
       "rank": 1,
-      "slug": "bear",
-      "word": "bear",
-      "score": 95,
+      "slug": "viking",
+      "word": "Viking",
+      "score": 92,
       "reason": "rising_search",
       "matched_terms": [
-        "packers vs bears",
-        "bears vs packers"
+        "commanders vs vikings",
+        "vikings",
+        "vikings game"
       ]
     },
     {
       "rank": 2,
-      "slug": "northwest",
-      "word": "northwest",
-      "score": 92,
-      "reason": "top_search",
+      "slug": "brown",
+      "word": "brown",
+      "score": 90,
+      "reason": "rising_search",
       "matched_terms": [
-        "virginia vs northwestern"
+        "browns vs ravens"
       ]
     },
     {
       "rank": 3,
-      "slug": "trail",
-      "word": "trail",
-      "score": 92,
-      "reason": "top_search",
+      "slug": "jet",
+      "word": "jet",
+      "score": 89,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "trail blazers vs wizards"
+        "jets vs patriots",
+        "patriots vs jets"
       ]
     },
     {
       "rank": 4,
-      "slug": "bill",
-      "word": "bill",
-      "score": 91,
-      "reason": "rising_search",
+      "slug": "panther",
+      "word": "panther",
+      "score": 88,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "broncos vs bills",
-        "bills vs broncos"
+        "carolina panthers vs pittsburgh steelers",
+        "panthers vs steelers"
       ]
     },
     {
       "rank": 5,
-      "slug": "hull",
-      "word": "hull",
-      "score": 90,
-      "reason": "top_search",
+      "slug": "dolphin",
+      "word": "dolphin",
+      "score": 84,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "hull vs liverpool"
+        "chargers vs dolphins",
+        "nfl standings miami dolphins"
       ]
     },
     {
       "rank": 6,
-      "slug": "hawk",
-      "word": "hawk",
-      "score": 89,
+      "slug": "rocket",
+      "word": "rocket",
+      "score": 83,
       "reason": "top_search",
       "matched_terms": [
-        "hornets vs hawks"
+        "thunder vs rockets"
       ]
     },
     {
       "rank": 7,
-      "slug": "family",
-      "word": "family",
-      "score": 87,
-      "reason": "top_search",
+      "slug": "thunder",
+      "word": "thunder",
+      "score": 83,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "demi moore christmas family photos"
+        "thunder vs rockets",
+        "thunder vs timberwolves"
       ]
     },
     {
       "rank": 8,
-      "slug": "game",
-      "word": "game",
-      "score": 86,
-      "reason": "mixed_signal",
+      "slug": "palace",
+      "word": "palace",
+      "score": 83,
+      "reason": "top_search",
       "matched_terms": [
-        "xbox game pass game removals",
-        "seahawks game"
+        "palace vs arsenal"
       ]
     },
     {
       "rank": 9,
-      "slug": "design",
-      "word": "design",
-      "score": 85,
+      "slug": "draw",
+      "word": "draw",
+      "score": 82,
       "reason": "top_search",
       "matched_terms": [
-        "scott bakula designing women exit"
+        "drew allar"
       ]
     }
   ],

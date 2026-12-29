@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-29T00:03:32.627Z",
+  "date": "2026-12-27",
+  "expires_at": "2026-12-30T00:03:32.627Z",
+  "source": {
+    "provider": "google_trends",
+    "dataset": "bigquery-public-data.google_trends",
+    "region": "US",
+    "tables": [
+      "top_terms",
+      "top_rising_terms"
+    ],
+    "attribution": "Data source: Google Trends"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "slug": "viking",
+      "word": "Viking",
+      "score": 92,
+      "reason": "rising_search",
+      "matched_terms": [
+        "commanders vs vikings",
+        "vikings",
+        "vikings game"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "brown",
+      "word": "brown",
+      "score": 90,
+      "reason": "rising_search",
+      "matched_terms": [
+        "browns vs ravens"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "jet",
+      "word": "jet",
+      "score": 89,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "jets vs patriots",
+        "patriots vs jets"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "panther",
+      "word": "panther",
+      "score": 88,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "carolina panthers vs pittsburgh steelers",
+        "panthers vs steelers"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "dolphin",
+      "word": "dolphin",
+      "score": 84,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "chargers vs dolphins",
+        "nfl standings miami dolphins"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "rocket",
+      "word": "rocket",
+      "score": 83,
+      "reason": "top_search",
+      "matched_terms": [
+        "thunder vs rockets"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "thunder",
+      "word": "thunder",
+      "score": 83,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "thunder vs rockets",
+        "thunder vs timberwolves"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "palace",
+      "word": "palace",
+      "score": 83,
+      "reason": "top_search",
+      "matched_terms": [
+        "palace vs arsenal"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "draw",
+      "word": "draw",
+      "score": 82,
+      "reason": "top_search",
+      "matched_terms": [
+        "drew allar"
+      ]
+    }
+  ],
+  "fallback_used": false
+}
