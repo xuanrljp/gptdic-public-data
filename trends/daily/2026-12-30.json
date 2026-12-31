@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-31T21:11:56.293Z",
+  "date": "2026-12-30",
+  "expires_at": "2027-01-01T21:11:56.293Z",
+  "source": {
+    "provider": "google_trends",
+    "dataset": "bigquery-public-data.google_trends",
+    "region": "US",
+    "tables": [
+      "top_terms",
+      "top_rising_terms"
+    ],
+    "attribution": "Data source: Google Trends"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "slug": "green",
+      "word": "green",
+      "score": 97,
+      "reason": "rising_search",
+      "matched_terms": [
+        "draymond green"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "grid",
+      "word": "grid",
+      "score": 92,
+      "reason": "mixed_signal",
+      "matched_terms": [
+        "power grid emergency declared",
+        "electrical grid",
+        "power grid emergency"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "declare",
+      "word": "declare",
+      "score": 90,
+      "reason": "top_search",
+      "matched_terms": [
+        "power grid emergency declared"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "villa",
+      "word": "villa",
+      "score": 89,
+      "reason": "top_search",
+      "matched_terms": [
+        "aston villa vs liverpool"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "risk",
+      "word": "risk",
+      "score": 88,
+      "reason": "rising_search",
+      "matched_terms": [
+        "erythritol stroke risk study"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "stroke",
+      "word": "stroke",
+      "score": 88,
+      "reason": "rising_search",
+      "matched_terms": [
+        "erythritol stroke risk study"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "film",
+      "word": "film",
+      "score": 85,
+      "reason": "top_search",
+      "matched_terms": [
+        "pedro pascal film flop"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "giant",
+      "word": "giant",
+      "score": 85,
+      "reason": "rising_search",
+      "matched_terms": [
+        "giants vs lions"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "rocket",
+      "word": "rocket",
+      "score": 84,
+      "reason": "rising_search",
+      "matched_terms": [
+        "rockets vs lakers"
+      ]
+    }
+  ],
+  "fallback_used": false
+}
