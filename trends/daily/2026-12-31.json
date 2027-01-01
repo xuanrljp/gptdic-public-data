@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T21:11:56.293Z",
-  "date": "2026-12-30",
-  "expires_at": "2027-01-01T21:11:56.293Z",
+  "generated_at": "2027-01-01T21:34:51.544Z",
+  "date": "2026-12-31",
+  "expires_at": "2027-01-02T21:34:51.544Z",
   "source": {
     "provider": "google_trends",
     "dataset": "bigquery-public-data.google_trends",
@@ -16,93 +16,95 @@
   "items": [
     {
       "rank": 1,
-      "slug": "green",
-      "word": "green",
-      "score": 97,
-      "reason": "rising_search",
-      "matched_terms": [
-        "draymond green"
-      ]
-    },
-    {
-      "rank": 2,
       "slug": "grid",
       "word": "grid",
-      "score": 92,
-      "reason": "mixed_signal",
+      "score": 88,
+      "reason": "rising_search",
       "matched_terms": [
-        "power grid emergency declared",
         "electrical grid",
         "power grid emergency"
       ]
     },
     {
-      "rank": 3,
-      "slug": "declare",
-      "word": "declare",
-      "score": 90,
+      "rank": 2,
+      "slug": "hour",
+      "word": "hour",
+      "score": 87,
       "reason": "top_search",
       "matched_terms": [
-        "power grid emergency declared"
+        "walmart new years eve hours"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "patch",
+      "word": "patch",
+      "score": 86,
+      "reason": "top_search",
+      "matched_terms": [
+        "gta 6 new patch"
       ]
     },
     {
       "rank": 4,
-      "slug": "villa",
-      "word": "villa",
-      "score": 89,
+      "slug": "buck",
+      "word": "buck",
+      "score": 85,
       "reason": "top_search",
       "matched_terms": [
-        "aston villa vs liverpool"
+        "bucks vs hawks"
       ]
     },
     {
       "rank": 5,
-      "slug": "risk",
-      "word": "risk",
-      "score": 88,
-      "reason": "rising_search",
+      "slug": "hawk",
+      "word": "hawk",
+      "score": 85,
+      "reason": "top_search",
       "matched_terms": [
-        "erythritol stroke risk study"
+        "bucks vs hawks"
       ]
     },
     {
       "rank": 6,
-      "slug": "stroke",
-      "word": "stroke",
-      "score": 88,
+      "slug": "spur",
+      "word": "spur",
+      "score": 82,
       "reason": "rising_search",
       "matched_terms": [
-        "erythritol stroke risk study"
+        "spurs vs hornets",
+        "spurs vs grizzlies"
       ]
     },
     {
       "rank": 7,
-      "slug": "film",
-      "word": "film",
-      "score": 85,
+      "slug": "wing",
+      "word": "wing",
+      "score": 82,
       "reason": "top_search",
       "matched_terms": [
-        "pedro pascal film flop"
+        "hurricanes vs red wings"
       ]
     },
     {
       "rank": 8,
-      "slug": "giant",
-      "word": "giant",
-      "score": 85,
-      "reason": "rising_search",
+      "slug": "year",
+      "word": "year",
+      "score": 81,
+      "reason": "mixed_signal",
       "matched_terms": [
-        "giants vs lions"
+        "walmart new years eve hours",
+        "new year's eve"
       ]
     },
     {
       "rank": 9,
       "slug": "rocket",
       "word": "rocket",
-      "score": 84,
+      "score": 81,
       "reason": "rising_search",
       "matched_terms": [
+        "rockets vs warriors",
         "rockets vs lakers"
       ]
     }
